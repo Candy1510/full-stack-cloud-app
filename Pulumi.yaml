@@ -1,0 +1,10 @@
+name: full-stack-cloud-app
+description: Containerized full-stack application on AWS with ECS Fargate, RDS, ALB, and CI/CD
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-typescript
