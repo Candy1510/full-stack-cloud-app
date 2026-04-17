@@ -1,0 +1,6 @@
+config:
+  aws:region: us-east-1
+  full-stack-cloud-app:dbPassword:
+    secure: AAABAE2Wr+s9l2Yc18pdRZTGzkN5PX93kHPlbDQWHHUE4CpAsy5poBs7jv4=
+  full-stack-cloud-app:dbName: appdb
+  full-stack-cloud-app:dbUser: appuser
